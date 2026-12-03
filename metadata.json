@@ -1,0 +1,6 @@
+{
+  "name": "VentureGrade",
+  "description": "Evaluate any business idea with structured viability scoring, unit economics analysis, risk breakdowns, and 90-day validation roadmaps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
